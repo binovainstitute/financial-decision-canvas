@@ -1,0 +1,22 @@
+Binova Smart Financial Decision Kit (Financial Decision Canvas & Financial Review Canvas)
+Hak Cipta (c) 2026 Binova Institute (PT Inovasi Berdampak Besar)
+https://binovainstitute.com/financial-decision-canvas/
+
+Repositori ini menggunakan struktur lisensi terbuka ganda (Dual-Scope Open License) agar seluruh kanvas, metodologi, dataset, dan kode dapat digunakan secara GRATIS oleh siapa pun dengan tetap mewajibkan atribusi kepada Binova Institute:
+
+1. KONTEN, KANVAS, METODOLOGI, PANDUAN, PDF, PROMPT & DATASET
+   (Folder: canvas-pdf/, ai-copilot/, templates/, datasets/, README.md, dokumen metodologi)
+   Dilisensikan di bawah: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   Lihat teks lengkap di: LICENSE-CONTENT-CC-BY-SA-4.0.txt
+   Ringkasan: Gratis dipakai, dibagikan, dan diadaptasi (termasuk untuk keperluan komersial),
+   WAJIB mencantumkan atribusi ke Binova Institute, dan setiap karya turunan yang dibagikan
+   ulang ke publik WAJIB menggunakan lisensi CC BY-SA 4.0 yang sama. Pemakaian dan modifikasi
+   internal perusahaan tetap 100% privat dan tidak mewajibkan publikasi data internal.
+
+2. KODE PROGRAM, APLIKASI HTML INTERAKTIF & MESIN HITUNG
+   (Folder: core/, app/, package.json)
+   Dilisensikan di bawah: Apache License, Version 2.0 (Apache-2.0)
+   Lihat teks lengkap di: LICENSE-CODE-APACHE-2.0.txt dan file atribusi wajib di: NOTICE
+   Ringkasan: Gratis dipakai, dimodifikasi, dan diintegrasikan ke proyek lain (termasuk MCP Server),
+   WAJIB menyertakan catatan hak cipta dan isi file NOTICE. Lisensi ini tidak memberikan izin
+   penggunaan merek dagang atau logo Binova Institute untuk endorsement produk pihak ketiga.

@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Dataset Benchmark Arus Kas & Kualitas Laba Emiten Bursa Efek Indonesia (FY2025 Audited)",
+    "author": "Binova Institute (PT Inovasi Berdampak Besar)",
+    "license": "CC-BY-SA-4.0",
+    "source_url": "https://binovainstitute.com/financial-decision-canvas/",
+    "updated_at": "2026-12-21",
+    "currency": "IDR (Miliar)"
+  },
+  "cases": [
+    {
+      "ticker": "NAYZ",
+      "company_name": "PT Hassana Boga Sejahtera Tbk",
+      "sector": "F&B Makanan Bayi",
+      "scale_category": "Menengah (PP 7/2021)",
+      "fiscal_year": "FY2025 Audited",
+      "revenue_bn_idr": 23.86,
+      "revenue_yoy_pct": -31.9,
+      "net_income_bn_idr": -4.29,
+      "operating_cashflow_bn_idr": 12.2,
+      "pattern": "Jebakan Kas Semu (Fake Cash Trap)",
+      "key_lesson": "Arus kas operasi positif Rp12,20 Miliar berasal dari penarikan piutang lama sementara omzet turun 31,9% dan perusahaan mencatat rugi bersih Rp4,29 Miliar.",
+      "fdc_verdict": "TUNDA / TOLAK EKSPANSI"
+    },
+    {
+      "ticker": "PPGL",
+      "company_name": "PT Prima Globalindo Logistik Tbk",
+      "sector": "Logistik & Freight Forwarding",
+      "scale_category": "Menengah - Berkembang",
+      "fiscal_year": "FY2025 Audited",
+      "pattern": "Disiplin Modal Kerja & Ekspansi Terukur",
+      "key_lesson": "Menunjukkan pentingnya menjaga keselarasan antara pertumbuhan pendapatan, kolektibilitas piutang, dan beban operasional sebelum menambah kapasitas aset.",
+      "fdc_verdict": "UJI PINTU 2 ARAH"
+    },
+    {
+      "ticker": "MIKA",
+      "company_name": "PT Mitra Keluarga Karyasehat Tbk",
+      "sector": "Layanan Kesehatan / Rumah Sakit",
+      "scale_category": "Korporasi Besar",
+      "fiscal_year": "FY2025 Audited",
+      "pattern": "Kualitas Laba Tunai & Imbal Hasil Modal Sehat",
+      "key_lesson": "Margin operasional kuat, konversi laba menjadi kas tunai konsisten, dan ekspansi belanja modal (CapEx) ditopang oleh kas internal yang sehat.",
+      "fdc_verdict": "LANJUT TERUKUR"
+    },
+    {
+      "ticker": "MYOR",
+      "company_name": "PT Mayora Indah Tbk",
+      "sector": "FMCG Makanan & Minuman",
+      "scale_category": "Korporasi Besar",
+      "fiscal_year": "FY2025 Audited",
+      "pattern": "Skala Ekspor & Manajemen Siklus Kas",
+      "key_lesson": "Memperlihatkan bagaimana bisnis manufaktur skala besar harus menjaga ruang aman margin dan perputaran persediaan saat harga bahan baku berfluktuasi.",
+      "fdc_verdict": "LANJUT DENGAN KONTROL MARGIN"
+    }
+  ]
+}

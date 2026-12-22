@@ -1,0 +1,29 @@
+{
+  "name": "@binovainstitute/financial-decision-canvas",
+  "version": "1.0.0",
+  "description": "Kerangka kerja terbuka Financial Decision Canvas (5 Gerbang) & Financial Review Canvas oleh Binova Institute",
+  "type": "module",
+  "main": "core/engine.mjs",
+  "exports": {
+    ".": "./core/engine.mjs"
+  },
+  "scripts": {
+    "test": "node core/engine.test.mjs"
+  },
+  "keywords": [
+    "financial-decision-canvas",
+    "financial-review-canvas",
+    "binova-institute",
+    "cashflow",
+    "decision-making",
+    "business-framework",
+    "mcp-ready"
+  ],
+  "author": "Binova Institute (PT Inovasi Berdampak Besar) <info@binovainstitute.com>",
+  "homepage": "https://binovainstitute.com/financial-decision-canvas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/binovainstitute/financial-decision-canvas.git"
+  },
+  "license": "Apache-2.0"
+}
