@@ -1,56 +1,56 @@
 {
   "meta": {
-    "title": "Dataset Benchmark Arus Kas & Kualitas Laba Emiten Bursa Efek Indonesia (FY2025 Audited)",
+    "title": "Indonesia Stock Exchange (IDX) Cash Flow & Earnings Quality Benchmark Dataset (FY2025 Audited)",
     "author": "Binova Institute (PT Inovasi Berdampak Besar)",
     "license": "CC-BY-SA-4.0",
     "source_url": "https://binovainstitute.com/financial-decision-canvas/",
-    "updated_at": "2026-12-21",
-    "currency": "IDR (Miliar)"
+    "updated_at": "2026-12-22",
+    "currency": "IDR (Billions)"
   },
   "cases": [
     {
       "ticker": "NAYZ",
       "company_name": "PT Hassana Boga Sejahtera Tbk",
-      "sector": "F&B Makanan Bayi",
-      "scale_category": "Menengah (PP 7/2021)",
+      "sector": "Baby Food & Consumer F&B",
+      "scale_category": "Medium Enterprise (Indonesia PP 7/2021)",
       "fiscal_year": "FY2025 Audited",
       "revenue_bn_idr": 23.86,
       "revenue_yoy_pct": -31.9,
       "net_income_bn_idr": -4.29,
       "operating_cashflow_bn_idr": 12.2,
-      "pattern": "Jebakan Kas Semu (Fake Cash Trap)",
-      "key_lesson": "Arus kas operasi positif Rp12,20 Miliar berasal dari penarikan piutang lama sementara omzet turun 31,9% dan perusahaan mencatat rugi bersih Rp4,29 Miliar.",
-      "fdc_verdict": "TUNDA / TOLAK EKSPANSI"
+      "pattern": "Fake Cash Trap (Receivables Liquidation Illusion)",
+      "key_lesson": "Positive operating cash flow of IDR 12.20B came primarily from one-off receivables collection while revenue dropped 31.9% and the company posted a net loss of IDR 4.29B.",
+      "fdc_verdict": "HOLD / REJECT EXPANSION"
     },
     {
       "ticker": "PPGL",
       "company_name": "PT Prima Globalindo Logistik Tbk",
-      "sector": "Logistik & Freight Forwarding",
-      "scale_category": "Menengah - Berkembang",
+      "sector": "Logistics & Freight Forwarding",
+      "scale_category": "Medium Enterprise - Growth",
       "fiscal_year": "FY2025 Audited",
-      "pattern": "Disiplin Modal Kerja & Ekspansi Terukur",
-      "key_lesson": "Menunjukkan pentingnya menjaga keselarasan antara pertumbuhan pendapatan, kolektibilitas piutang, dan beban operasional sebelum menambah kapasitas aset.",
-      "fdc_verdict": "UJI PINTU 2 ARAH"
+      "pattern": "Working Capital Discipline & Measured Expansion",
+      "key_lesson": "Demonstrates why revenue trajectory, receivables collection (DSO), and operating overhead must align before adding fixed fleet capacity; favors reversible leasing pilots.",
+      "fdc_verdict": "SMALL PILOT (TWO-WAY DOOR)"
     },
     {
       "ticker": "MIKA",
       "company_name": "PT Mitra Keluarga Karyasehat Tbk",
-      "sector": "Layanan Kesehatan / Rumah Sakit",
-      "scale_category": "Korporasi Besar",
+      "sector": "Healthcare / Hospital Network",
+      "scale_category": "Large Enterprise",
       "fiscal_year": "FY2025 Audited",
-      "pattern": "Kualitas Laba Tunai & Imbal Hasil Modal Sehat",
-      "key_lesson": "Margin operasional kuat, konversi laba menjadi kas tunai konsisten, dan ekspansi belanja modal (CapEx) ditopang oleh kas internal yang sehat.",
-      "fdc_verdict": "LANJUT TERUKUR"
+      "pattern": "High Cash Earnings Quality & Disciplined Capital Allocation",
+      "key_lesson": "Strong operating margins, consistent profit-to-cash conversion, near-zero debt, and CapEx fully funded by internal cash generation.",
+      "fdc_verdict": "APPROVE & PROCEED"
     },
     {
       "ticker": "MYOR",
       "company_name": "PT Mayora Indah Tbk",
-      "sector": "FMCG Makanan & Minuman",
-      "scale_category": "Korporasi Besar",
+      "sector": "FMCG Food & Beverage Manufacturing",
+      "scale_category": "Large Enterprise",
       "fiscal_year": "FY2025 Audited",
-      "pattern": "Skala Ekspor & Manajemen Siklus Kas",
-      "key_lesson": "Memperlihatkan bagaimana bisnis manufaktur skala besar harus menjaga ruang aman margin dan perputaran persediaan saat harga bahan baku berfluktuasi.",
-      "fdc_verdict": "LANJUT DENGAN KONTROL MARGIN"
+      "pattern": "Export Scale & Cash Conversion Cycle Management",
+      "key_lesson": "Illustrates how large-scale manufacturers must safeguard gross margin headroom, inventory turnover, and staged financing when raw material costs fluctuate.",
+      "fdc_verdict": "RESTRUCTURE WITH MARGIN GUARDRAILS"
     }
   ]
 }

@@ -20,4 +20,4 @@ Under the following terms:
   restrict others from doing anything the license permits.
 
 Attribution Format:
-"Financial Decision Canvas & Financial Review Canvas oleh Binova Institute (https://binovainstitute.com/financial-decision-canvas/), berlisensi CC BY-SA 4.0."
+"Financial Decision Canvas & Financial Review Canvas by Binova Institute (https://binovainstitute.com/financial-decision-canvas/), licensed under CC BY-SA 4.0."

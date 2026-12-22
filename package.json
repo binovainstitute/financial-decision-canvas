@@ -1,7 +1,7 @@
 {
   "name": "@binovainstitute/financial-decision-canvas",
-  "version": "1.0.0",
-  "description": "Kerangka kerja terbuka Financial Decision Canvas (5 Gerbang) & Financial Review Canvas oleh Binova Institute",
+  "version": "1.1.0",
+  "description": "Open-access Financial Decision Canvas (5 Gates) & Financial Review Canvas framework, zero-dependency calculation engine, and AI Copilot pack by Binova Institute",
   "type": "module",
   "main": "core/engine.mjs",
   "exports": {

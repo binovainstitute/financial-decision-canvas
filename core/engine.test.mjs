@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { evaluateFinancialDecision } from "./engine.mjs";
 
-// Kasus 1: Sinyal Jebakan Kas Semu (terinspirasi pola NAYZ) -> wajib TUNDA / TOLAK
+// Case 1: Fake Cash Trap signal (inspired by NAYZ pattern) -> must return HOLD / REJECT
 const trapCase = evaluateFinancialDecision({
   cashBalance: 1200_000_000,
   monthlyFixedCost: 220_000_000,
@@ -11,10 +11,10 @@ const trapCase = evaluateFinancialDecision({
   isOneWayDoor: true,
   cashFromReceivablesOnly: true,
 });
-assert.equal(trapCase.verdict, "TUNDA / TOLAK");
+assert.equal(trapCase.verdict, "HOLD / REJECT");
 assert.equal(trapCase.gates[2].pass, false);
 
-// Kasus 2: Bisnis sehat, napas kas > 3 bulan, margin aman -> wajib LANJUT
+// Case 2: Healthy business, > 3 months runway, safe margins -> must return PROCEED
 const healthyCase = evaluateFinancialDecision({
   cashBalance: 1000_000_000,
   monthlyFixedCost: 150_000_000,
@@ -25,10 +25,10 @@ const healthyCase = evaluateFinancialDecision({
   expectedMonthlyNetLift: 25_000_000,
   cashFromReceivablesOnly: false,
 });
-assert.equal(healthyCase.verdict, "LANJUT");
+assert.equal(healthyCase.verdict, "PROCEED");
 assert.equal(healthyCase.passedCount, 5);
 
-// Kasus 3: Kas cukup tapi payback lambat -> UJI KECIL
+// Case 3: Solid cash runway but slow payback -> must return SMALL PILOT (TWO-WAY DOOR)
 const testSmallCase = evaluateFinancialDecision({
   cashBalance: 1000_000_000,
   monthlyFixedCost: 150_000_000,
@@ -39,6 +39,6 @@ const testSmallCase = evaluateFinancialDecision({
   expectedMonthlyNetLift: 10_000_000,
   cashFromReceivablesOnly: false,
 });
-assert.equal(testSmallCase.verdict, "UJI KECIL (PINTU 2 ARAH)");
+assert.equal(testSmallCase.verdict, "SMALL PILOT (TWO-WAY DOOR)");
 
 console.log("ALL 3 FINANCIAL DECISION CANVAS ENGINE TESTS PASSED!");

@@ -4,42 +4,42 @@
 [![Code License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE-CODE-APACHE-2.0.txt)
 [![Binova Institute](https://img.shields.io/badge/By-Binova_Institute-191839.svg)](https://binovainstitute.com/financial-decision-canvas/)
 
-> **Uji keputusan bisnis dalam 15 menit sebelum mengeluarkan puluhan juta rupiah.**
-> Kerangka kerja terbuka (*open access*), aplikasi offline interaktif, dokumen PDF siap ketik, paket **AI Copilot Keuangan**, dan mesin hitung 5 gerbang yang dikembangkan oleh **[Binova Institute](https://binovainstitute.com/)** (PT Inovasi Berdampak Besar).
+> **Stress-test any business decision in 15 minutes before committing major capital.**
+> Open-access business decision framework, offline interactive HTML app, fillable PDF toolkit, **AI Financial Copilot** pack, and a zero-dependency 5-Gate JavaScript evaluation engine built by **[Binova Institute](https://binovainstitute.com/)** (PT Inovasi Berdampak Besar).
 
-## Kenapa Proyek Ini Dibuka Gratis?
+## Why Is This Project Open Access?
 
-Banyak bisnis tetap mengalami krisis kas meskipun saldo bank terlihat tebal. Melalui riset laporan keuangan publik emiten Bursa Efek Indonesia tahun buku 2025 dan pengalaman kelas di **Binova Institute**, pola *"Jebakan Kas Semu"* (arus kas positif sesaat karena menarik piutang lama, sementara omzet turun dan usaha rugi) menjadi pemicu tersering salah langkah saat ekspansi atau tutup buku.
+Many businesses still run into a cash crunch even when their bank balance looks healthy. Through audited FY2025 Indonesia Stock Exchange (IDX) research and executive workshops at **Binova Institute**, the **"Fake Cash Trap"** pattern (positive operating cash flow driven by one-off receivables collection while revenue falls and net income turns negative) emerged as one of the most frequent triggers of costly expansion mistakes.
 
-Kami membuka seluruh paket **Financial Decision Canvas** dan **Financial Review Canvas** secara **100% gratis dan terbuka** agar pemilik usaha, manajer, dosen, mahasiswa, hingga pengembang agen AI di Indonesia dapat menggunakannya secara luas dengan standar yang jelas.
+We release the complete **Financial Decision Canvas** and **Financial Review Canvas** bundle **100% free and open access** so founders, executives, finance managers, educators, students, and AI agent developers worldwide can adopt a clear, numbers-backed decision standard.
 
-## Isi Repositori
+## Repository Contents
 
-| Folder / File | Isi & Kegunaan | Lisensi |
-| --- | --- | --- |
-| `app/financial-decision-canvas.html` | Aplikasi web interaktif 100% offline (cukup klik 2x di browser) | Apache 2.0 |
-| `canvas-pdf/` | Tautan resmi PDF Interaktif 10 halaman (74 field ketik), Decision Memo 1 halaman, Panduan 5 Red Flag Arus Kas, & Google Sheets 10 Tab | CC BY-SA 4.0 |
-| `ai-copilot/` | Playbook Prompt, file `SKILL.md`, panduan Custom Gem/GPT, dan Knowledge Base JSON | CC BY-SA 4.0 |
-| `core/engine.mjs` | Mesin hitung 5 gerbang *zero-dependency* (siap dipakai untuk CLI, aplikasi web, dan **MCP Server**) | Apache 2.0 |
-| `datasets/idx-fy2025-benchmarks.json` | Dataset 4 studi kasus emiten Bursa Efek Indonesia FY2025 (NAYZ, PPGL, MIKA, MYOR) | CC BY-SA 4.0 |
-| `templates/` | Template pesan WhatsApp permintaan data ke admin dan format Decision Memo 1 halaman | CC BY-SA 4.0 |
+| Folder / File | Contents & Purpose | License |
+| :--- | :--- | :--- |
+| `app/` | Access guide for the 100% offline interactive 1-page HTML web app (runs locally in any browser) | Apache 2.0 |
+| `canvas-pdf/` | Official links to the 10-page interactive fillable PDF (74 fields), 1-page Decision Memo, 5 Cash-Flow Red Flags checklist, and 10-Tab Google Sheets workbook | CC BY-SA 4.0 |
+| `ai-copilot/` | 7-Prompt Playbook, portable `AI_Skill_SKILL.md` (English default with automatic user-language matching), Custom Gem/GPT/Claude/NotebookLM setup guide, and structured `Knowledge_Base.json` | CC BY-SA 4.0 |
+| `core/engine.mjs` | Zero-dependency 5-Gate evaluation engine (ready for CLI, web apps, and **MCP Server** integration) | Apache 2.0 |
+| `datasets/idx-fy2025-benchmarks.json` | Audited FY2025 benchmark dataset of 4 Indonesia Stock Exchange (IDX) public companies (NAYZ, PPGL, MIKA, MYOR) | CC BY-SA 4.0 |
+| `templates/Finance_Admin_Message_and_Decision_Memo.md` | Ready-to-send finance data request messages and a printable 1-Page Boardroom Decision Memo template | CC BY-SA 4.0 |
 
-## 5 Gerbang Financial Decision Canvas
+## The 5 Gates of the Financial Decision Canvas
 
-1. **Gerbang 1 (Napas Kas):** Memastikan sisa kas setelah belanja tetap cukup membiayai operasional wajib minimal 3 bulan.
-2. **Gerbang 2 (Titik Impas & Ruang Aman):** Menghitung batas aman penjualan minimal 20% di atas titik impas.
-3. **Gerbang 3 (Kualitas Laba Tunai):** Menyaring jebakan kas semu agar uang yang dibelanjakan benar berasal dari laba sehat, bukan sekadar penarikan piutang sementara.
-4. **Gerbang 4 (Imbal Hasil & Balik Modal):** Mengukur proporsi belanja terhadap kas dan estimasi waktu balik modal.
-5. **Gerbang 5 (Pintu 1 Arah vs 2 Arah):** Membedakan keputusan permanen berisiko tinggi dari eksperimen kecil yang mudah dibatalkan.
+1. **Gate 1 (Cash Runway & Cash Conversion Cycle):** Confirms that post-decision cash still covers at least 3.0 months of mandatory fixed operating costs without getting trapped in slow receivables.
+2. **Gate 2 (Unit Economics & Break-Even Safety):** Calculates monthly Break-Even Point (BEP) and verifies a healthy Margin of Safety above break-even.
+3. **Gate 3 (Cash Earnings Quality):** Screens out the Fake Cash Trap so capital is deployed from genuine operating profitability rather than one-off receivables liquidation.
+4. **Gate 4 (Capital Allocation & Payback):** Evaluates capital intensity, payback window, and ROE/ROIC value spread against cost of capital (WACC).
+5. **Gate 5 (Debt Risk & Door Classification):** Separates irreversible **One-Way Door** commitments from reversible **Two-Way Door** pilots with an explicit cut-loss guardrail.
 
-## Cara Pakai Cepat
+## Quick Start
 
-### 1. Untuk Pemilik Usaha & Praktisi (Tanpa Coding)
-1. Unduh paket lengkap PDF siap ketik & Google Sheets 10 Tab langsung di [Folder Google Drive Resmi Binova](https://drive.google.com/drive/folders/1e0umIeG0s3L2E_uMfONBsjSg8XJsBCwk) atau klik **Code -> Download ZIP** di repositori ini.
-2. Buka `app/financial-decision-canvas.html` langsung di Chrome, Safari, atau Edge (berjalan 100% di perangkatmu, data keuangan tidak dikirim ke server mana pun).
-3. Gunakan Decision Memo 1 halaman saat rapat manajemen atau tutup buku.
+### 1. For Founders, Executives & Practitioners (No Coding Required)
+1. Download the complete fillable PDF bundle and 10-Tab Google Sheets workbook from the [Official Binova Institute Google Drive Folder](https://drive.google.com/drive/folders/1e0umIeG0s3L2E_uMfONBsjSg8XJsBCwk), or click **Code -> Download ZIP** in this repository.
+2. Open the interactive 1-page HTML app in Chrome, Safari, or Edge (runs 100% locally on your device; no financial figures are ever sent to any external server).
+3. Use the 1-Page Boardroom Decision Memo during executive meetings or quarterly reviews.
 
-### 2. Untuk Developer & Integrasi MCP Server
+### 2. For Developers & MCP Server Integration
 ```bash
 node core/engine.test.mjs
 ```
@@ -47,7 +47,7 @@ node core/engine.test.mjs
 ```js
 import { evaluateFinancialDecision } from "./core/engine.mjs";
 
-const hasil = evaluateFinancialDecision({
+const result = evaluateFinancialDecision({
   cashBalance: 1_000_000_000,
   monthlyFixedCost: 150_000_000,
   monthlyRevenue: 500_000_000,
@@ -57,22 +57,22 @@ const hasil = evaluateFinancialDecision({
   expectedMonthlyNetLift: 25_000_000,
 });
 
-console.log(hasil.verdict, hasil.metrics);
+console.log(result.verdict, result.metrics);
 ```
 
-## Lisensi, Atribusi Wajib & Jaminan Privasi Korporat
+## Licensing, Required Attribution & Corporate Privacy
 
-Repositori ini gratis dipakai untuk kebutuhan pribadi, edukasi, maupun komersial dengan ketentuan:
-- **Kanvas, PDF, Prompt, Dataset:** [CC BY-SA 4.0](LICENSE-CONTENT-CC-BY-SA-4.0.txt) (wajib atribusi ke **Binova Institute** dan turunan yang dibagikan ulang ke publik wajib ikut CC BY-SA 4.0).
-- **Pemakaian Internal Perusahaan 100% Privat:** Mengisi atau memodifikasi kanvas untuk kebutuhan internal perusahaan tidak pernah mewajibkan publikasi data keuangan atau dokumen internal ke publik.
-- **Kode Aplikasi & Engine:** [Apache 2.0](LICENSE-CODE-APACHE-2.0.txt) (wajib mempertahankan file [NOTICE](NOTICE)).
+This repository is free for personal, academic, and commercial use under a dual-scope open license:
+- **Canvas, PDFs, Prompts & Datasets:** [CC BY-SA 4.0](LICENSE-CONTENT-CC-BY-SA-4.0.txt) (attribution to **Binova Institute** is required, and publicly redistributed derivatives must use CC BY-SA 4.0).
+- **100% Private Internal Corporate Use:** Filling out or adapting the canvas for internal company decisions never obligates you to publish confidential financial figures or internal documents.
+- **Application Code & Calculation Engine:** [Apache 2.0](LICENSE-CODE-APACHE-2.0.txt) (must preserve the [NOTICE](NOTICE) file).
 
-Lihat contoh format atribusi siap salin di [ATTRIBUTION.md](ATTRIBUTION.md) dan batasan edukasi di [DISCLAIMER.md](DISCLAIMER.md).
+See ready-to-copy attribution formats in [ATTRIBUTION.md](ATTRIBUTION.md) and educational scope boundaries in [DISCLAIMER.md](DISCLAIMER.md).
 
-## Butuh Pendampingan Implementasi di Perusahaan?
+## Need Hands-On Corporate Facilitation?
 
-Kerangka kerja dan kit ini selalu gratis. Jika perusahaanmu membutuhkan sesi bedah laporan keuangan tertutup (*Boardroom Clinic*), audit SOP dan margin 1 hari, atau *6-Week Execution Sprint* bersama tim praktisi **Binova Institute**, pelajari jalur korporat kami di:
-- Website resmi: [binovainstitute.com/financial-decision-canvas](https://binovainstitute.com/financial-decision-canvas/)
-- Paket persetujuan direksi: [binovainstitute.com/boardroom-pack](https://binovainstitute.com/boardroom-pack/)
-- Konsultasi korporat: [tally.so/r/0V8M0Q](https://tally.so/r/0V8M0Q)
+The framework and toolkit are always free. If your leadership team wants a confidential boardroom clinic (*Applied Decision Clinic*), a 1-day *Pilot Decision Session*, or a 6-week *Action Learning Sprint* under Full Mutual NDA and 100% Client IP Ownership, explore our corporate track:
+- Official page: [binovainstitute.com/financial-decision-canvas](https://binovainstitute.com/financial-decision-canvas/)
+- Boardroom Approval Pack: [binovainstitute.com/boardroom-pack](https://binovainstitute.com/boardroom-pack/)
+- Corporate inquiry form: [tally.so/r/0V8M0Q](https://tally.so/r/0V8M0Q)
 - Email: `info@binovainstitute.com`

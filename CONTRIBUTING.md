@@ -1,15 +1,15 @@
-# Panduan Kontribusi
+# Contributing Guide
 
-Terima kasih sudah tertarik ikut mengembangkan ekosistem terbuka **Financial Decision Canvas** bersama **Binova Institute**!
+Thank you for your interest in contributing to the open-source **Financial Decision Canvas** ecosystem by **Binova Institute**!
 
-## Bentuk Kontribusi yang Sangat Diterima
-1. **Studi Kasus Emiten Publik Baru:** Menambahkan ringkasan laporan keuangan auditan ke `datasets/idx-fy2025-benchmarks.json` (wajib menyertakan tautan sumber resmi laporan keuangan).
-2. **Peningkatan Mesin Hitung & Validasi:** Perbaikan *edge case*, penambahan unit test di `core/engine.test.mjs`, atau wrapper SDK/MCP Server.
-3. **Adaptasi Industri & Terjemahan:** Contoh penerapan kanvas untuk sektor F&B, ritel, manufaktur ringan, jasa profesional, atau terjemahan bahasa Inggris.
+## Welcome Contributions
+1. **New Audited Public-Company Case Studies:** Add verified financial benchmark summaries to `datasets/idx-fy2025-benchmarks.json` or propose new regional/global datasets (must include official audited annual report or filing URLs).
+2. **Engine & Validation Improvements:** Handle additional edge cases, add unit tests in `core/engine.test.mjs`, or build SDK and MCP Server wrappers.
+3. **Industry Adaptations & Translations:** Share domain-specific canvas walkthroughs (F&B, retail, light manufacturing, professional services, SaaS) or localized translations.
 
-## Alur Pull Request
-1. Fork repositori ini dan buat branch baru (misalnya `feat/tambah-kasus-emiten`).
-2. Pastikan unit test berjalan hijau dengan menjalankan `node core/engine.test.mjs`.
-3. Ajukan Pull Request dengan penjelasan singkat konteks perubahan.
+## Pull Request Workflow
+1. Fork this repository and create a feature branch (for example, `feat/add-benchmark-case`).
+2. Verify all unit tests pass locally by running `node core/engine.test.mjs`.
+3. Open a Pull Request with a clear summary of your changes and supporting data sources.
 
-Dengan mengirimkan kontribusi, kamu setuju kontribusimu dilisensikan sesuai struktur lisensi repositori ini (**CC BY-SA 4.0** untuk konten/dataset dan **Apache 2.0** untuk kode).
+By submitting a contribution, you agree that your work will be licensed under this repository's dual-scope open license (**CC BY-SA 4.0** for content/datasets and **Apache 2.0** for code).
