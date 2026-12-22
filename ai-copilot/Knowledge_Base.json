@@ -1,0 +1,209 @@
+{
+  "framework": "Binova Smart Financial Decision Kit (FDC + FRC 2027)",
+  "publisher": "Binova Institute (PT Inovasi Berdampak Besar)",
+  "website": "https://binovainstitute.com/",
+  "hero_benchmark_ticker": "NAYZ",
+  "core_philosophy": {
+    "architecture": "FDC-First (Decision Gatekeeper), FRC-Bonus (Year-End Diagnostic & Baseline Handoff)",
+    "quick_mode_inputs": [
+      "Keputusan bisnis & Total Dana Riil (CapEx + biaya tersembunyi + modal kerja awal)",
+      "Saldo kas aman saat ini",
+      "Rata-rata omzet bulanan & Margin Kotor (GPM %)",
+      "Biaya tetap rutin bulanan (OPEX tetap)",
+      "Jenis keputusan: Pintu 1 Arah (irreversible) vs Pintu 2 Arah (reversible/pilot)"
+    ]
+  },
+  "five_gates_fdc": [
+    {
+      "gate": 1,
+      "name": "Napas Kas & Siklus Kas (CCC)",
+      "formulas": {
+        "CCC_days": "DSO + DIO - DPO",
+        "Quick_Ratio": "(Kas + Piutang) / Utang Lancar"
+      },
+      "thresholds": {
+        "AMAN": "DSO <= 70 hari AND Quick Ratio >= 1.5x AND Kas pasca-keputusan >= 3 bulan biaya tetap",
+        "WASPADA": "DSO 71-90 hari OR Quick Ratio 1.0x-1.49x OR OCF positif hanya dari pencairan piutang sekali jalan",
+        "KRITIS": "Quick Ratio < 1.0x OR Kas pasca-keputusan < 1.5 bulan biaya tetap / negatif"
+      }
+    },
+    {
+      "gate": 2,
+      "name": "Unit Economics & Titik Impas (BEP)",
+      "formulas": {
+        "BEP_monthly": "Biaya Tetap Bulanan / Contribution Margin %",
+        "Margin_of_Safety_pct": "(Omzet Bulanan - BEP Bulanan) / Omzet Bulanan"
+      },
+      "thresholds": {
+        "AMAN": "MoS >= 30%",
+        "WASPADA": "MoS 15% - 29.9%",
+        "KRITIS": "MoS < 15% OR Omzet aktual < BEP (MoS negatif)"
+      }
+    },
+    {
+      "gate": 3,
+      "name": "Efisiensi & Kualitas Laba",
+      "formulas": {
+        "Quality_of_Income": "Arus Kas Operasi (OCF) / Laba Bersih",
+        "OPEX_Discipline": "Pertumbuhan OPEX % vs Pertumbuhan Omzet %"
+      },
+      "thresholds": {
+        "AMAN": "Laba Bersih > 0 AND QoI >= 1.0x AND Pertumbuhan OPEX <= 50% Pertumbuhan Omzet",
+        "WASPADA": "Laba Bersih > 0 AND (QoI 0.8x-0.99x OR OPEX tumbuh > Omzet)",
+        "KRITIS": "Laba Bersih <= 0 (Rugi) OR QoI < 0.8x"
+      }
+    },
+    {
+      "gate": 4,
+      "name": "Alokasi Modal & Nilai Tambah",
+      "formulas": {
+        "Value_Spread_pct": "ROE (atau ROIC) - WACC"
+      },
+      "thresholds": {
+        "AMAN": "Spread > +2.0%",
+        "WASPADA": "Spread 0.0% - +2.0%",
+        "KRITIS": "Spread <= 0.0% (Membakar nilai ekuitas)"
+      }
+    },
+    {
+      "gate": 5,
+      "name": "Risiko, Utang & Pintu Keluar",
+      "formulas": {
+        "Interest_Bearing_DER": "Total Utang Berbunga / Total Ekuitas",
+        "Interest_Coverage_Ratio": "EBIT / Beban Bunga"
+      },
+      "thresholds": {
+        "AMAN": "DER <= 1.0x AND ICR >= 3.0x AND Batas cut-loss jelas",
+        "WASPADA": "DER 1.01x-1.5x OR ICR 2.0x-2.99x OR Pintu 1 Arah dengan 1-2 gerbang Waspada",
+        "KRITIS": "DER > 1.5x OR ICR < 2.0x OR Pintu 1 Arah saat bisnis inti merugi"
+      }
+    }
+  ],
+  "verdict_rules": {
+    "SETUJU JALAN": "0 Gerbang Kritis dan maksimal 1 Gerbang Waspada",
+    "UJI COBA KECIL": "Dapat dikonversi menjadi Pintu 2 Arah (sewa/maklon/pilot terbatas) dengan cut-loss ketat",
+    "UBAH STRUKTUR": "Bisnis inti sehat tetapi perlu perbaikan skema pembiayaan, DP/piutang, atau disiplin OPEX sebelum eksekusi penuh",
+    "TUNDA / TOLAK": ">= 2 Gerbang Kritis, ATAU Gerbang 1 Kritis, ATAU operasi inti rugi/di bawah BEP namun memaksakan Pintu 1 Arah"
+  },
+  "public_benchmarks_indonesia_fy2025": [
+    {
+      "rank": 1,
+      "role": "CONTOH UTAMA (HERO)",
+      "ticker": "NAYZ",
+      "company": "PT Hassana Boga Sejahtera Tbk",
+      "scale_tier": "Kategori Menengah (PP 7/2021) - Papan Akselerasi BEI",
+      "industry": "F&B Makanan Bayi",
+      "decision_tested": "Belanja modal / ekspansi lini baru saat omzet kontraksi (CapEx Rp6,50M; Total Dana Riil Rp7,70M; Pintu 1 Arah)",
+      "metrics_fy2025": {
+        "net_sales_idr_b": 23.86,
+        "sales_yoy_pct": -31.89,
+        "gross_profit_idr_b": 6.68,
+        "gpm_pct": 28.01,
+        "net_income_idr_b": -4.29,
+        "npm_pct": -18.0,
+        "ocf_idr_b": 12.2,
+        "capex_idr_b": 6.5,
+        "dso_days": 4.1,
+        "roe_pct": -6.51,
+        "interest_bearing_der": 0.001,
+        "mos_pct": -63.3
+      },
+      "fdc_verdict": "TUNDA / TOLAK",
+      "key_lesson": "Jebakan kas semu: OCF +Rp12,20M berasal dari pencairan piutang sekali jalan, padahal omzet anjlok -31,9%, rugi bersih -Rp4,29M, dan omzet bulanan di bawah BEP.",
+      "sources": [
+        "https://hassana.co.id/wp-content/uploads/2026/04/Annual-Report-2025-FINAL.pdf",
+        "https://carisaham.com/emiten/profile/NAYZ"
+      ]
+    },
+    {
+      "rank": 2,
+      "role": "PEMBANDING MENENGAH B2B",
+      "ticker": "PPGL",
+      "company": "PT Prima Globalindo Logistik Tbk",
+      "scale_tier": "Kategori Menengah - Papan Akselerasi BEI",
+      "industry": "Transportasi & Logistik",
+      "decision_tested": "Penambahan armada & fasilitas logistik (CapEx Rp16,5M; Pintu 2 Arah via sewa/leasing)",
+      "metrics_fy2025": {
+        "net_sales_idr_b": 175.0,
+        "sales_yoy_pct": -17.45,
+        "ebitda_idr_b": 30.5,
+        "net_income_idr_b": 7.1,
+        "npm_pct": 4.06,
+        "ocf_idr_b": 23.1,
+        "qoi_x": 3.25,
+        "capex_idr_b": 16.5,
+        "fcf_idr_b": 6.5,
+        "dso_days": 83.0,
+        "roe_pct": 9.25,
+        "interest_bearing_der": 0.67
+      },
+      "fdc_verdict": "UJI COBA KECIL",
+      "key_lesson": "OCF kuat (Rp23,1M), tetapi omzet turun -17,5%, ROE < WACC, dan Current Ratio < 1x; solusi aman adalah sewa armada fleksibel (Pintu 2 Arah).",
+      "sources": [
+        "https://carisaham.com/emiten/profile/PPGL"
+      ]
+    },
+    {
+      "rank": 3,
+      "role": "BENCHMARK IDEAL",
+      "ticker": "MIKA",
+      "company": "PT Mitra Keluarga Karyasehat Tbk",
+      "scale_tier": "Kategori Besar - Papan Utama BEI",
+      "industry": "Jasa Kesehatan (Rumah Sakit)",
+      "decision_tested": "Ekspansi jaringan RS baru & alat medis (CapEx Rp975,9M; 100% Kas Internal)",
+      "metrics_fy2025": {
+        "net_sales_idr_b": 5368.32,
+        "sales_yoy_pct": 10.13,
+        "gpm_pct": 54.74,
+        "opm_pct": 30.82,
+        "net_income_idr_b": 1364.81,
+        "npm_pct": 25.42,
+        "ocf_idr_b": 1934.75,
+        "qoi_x": 1.42,
+        "fcf_idr_b": 958.84,
+        "dso_days": 49.9,
+        "quick_ratio": 4.34,
+        "roe_pct": 18.81,
+        "interest_bearing_der": 0.001
+      },
+      "fdc_verdict": "SETUJU JALAN",
+      "key_lesson": "5 dari 5 gerbang aman: margin tebal, kas melimpah (Rp2,54T), FCF positif setelah CapEx, nyaris bebas utang.",
+      "sources": [
+        "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202604/cccc03cf7f_20669e3354.pdf",
+        "https://www.sesaham.com/emiten/MIKA",
+        "https://carisaham.com/emiten/profile/MIKA"
+      ]
+    },
+    {
+      "rank": 4,
+      "role": "PEMBANDING KORPORASI BESAR",
+      "ticker": "MYOR",
+      "company": "PT Mayora Indah Tbk",
+      "scale_tier": "Kategori Besar - Papan Utama BEI",
+      "industry": "Manufaktur FMCG",
+      "decision_tested": "Ekspansi pabrik Jayanti 3 & Pasuruan via Obligasi III Tahap II (Rp1,0T) & Tahap III (Rp827,5M)",
+      "metrics_fy2025": {
+        "net_sales_idr_b": 38680.0,
+        "sales_yoy_pct": 7.23,
+        "gpm_pct": 21.95,
+        "opm_pct": 9.62,
+        "net_income_idr_b": 2860.0,
+        "npm_pct": 7.39,
+        "ocf_idr_b": 1520.0,
+        "qoi_x": 0.53,
+        "dso_days": 81.6,
+        "roe_pct": 15.58,
+        "interest_bearing_der": 0.25,
+        "icr_x": 6.27,
+        "recovery_9m_2026": "GPM pulih ke 25,10% dan Laba Bersih naik +31,2% ke Rp2,42T setelah efisiensi HPP & tekan bunga bank (-34,83%)"
+      },
+      "fdc_verdict": "UBAH STRUKTUR",
+      "key_lesson": "Omzet tumbuh +7,23% tetapi QoI hanya 0,53x & DSO 81,6 hari; pendanaan bertahap + pemulihan margin terbukti membalikkan kinerja di 9M 2026.",
+      "sources": [
+        "https://mayoraindah.co.id/assets/upload/file/pt-mayora-indah-tbk-and-its-subsidaries-2025.pdf",
+        "https://emitennews.com/news/mayora-myor-raup-laba-286-triliun-menciut-466-persen",
+        "https://www.cnbcindonesia.com/market/20261216160808-17-794838/laba-myor-meroket-312-tapi-pendapatan-hanya-359-ini-penyebabnya"
+      ]
+    }
+  ]
+}
