@@ -1,124 +1,125 @@
 # Binova AI Prompt Playbook: Smart Financial Decision Kit (FDC + FRC 2027)
 
-Kumpulan **7 prompt siap salin-tempel** untuk **Gemini, ChatGPT, Claude, dan DeepSeek**. Dirancang khusus agar pemilik bisnis dan tim keuangan bisa berdiskusi langsung dengan AI memakai standar **5 Gerbang FDC** dan **Bonus FRC** dari Binova Institute.
+A curated set of **7 copy-paste prompts** for **Gemini, ChatGPT, Claude, and DeepSeek**. Designed so business owners, executives, and finance teams can run structured stress-tests using **Binova Institute's 5-Gate Financial Decision Canvas** and **Bonus Financial Review Canvas**.
 
-> **Tips Privasi Cepat:** Sebelum menempel data atau mengunggah file PDF/Excel laporan keuangan ke AI publik, hapus/samarkan nama bank spesifik, nomor rekening, NPWP, dan nama pribadi klien/karyawan (cukup pakai kode seperti "Klien A", "Supplier B", dan angka dalam Juta/Miliar Rp).
+> **Language Tip:** All prompts below default to English. You can also reply or paste data in any language (including Bahasa Indonesia) and the AI Copilot will automatically match your language.
+> **Quick Privacy Tip:** Before pasting figures or uploading PDF/Excel statements to a public AI chat, mask specific bank names, account numbers, tax IDs, and client or employee names (use labels like "Client A" or "Supplier B" and rounded currency units).
 
-## Prompt 1: Mode Estimasi Cepat 5 Menit (Tanpa Neraca Lengkap)
-*Cocok untuk founder/UKM yang belum punya laporan Neraca lengkap dan ingin uji cepat 1 keputusan hari ini.*
+## Prompt 1: 5-Minute Quick Estimation Mode (No Full Balance Sheet Needed)
+*Best for founders and SMEs without a clean Balance Sheet who want to stress-test 1 decision today.*
 
 ```text
-Berperanlah sebagai CFO advisor berbasis kerangka Binova Financial Decision Canvas (FDC). Saya belum punya Neraca lengkap, jadi gunakan Mode Estimasi Cepat (5 Angka Dasar).
+Act as a senior CFO advisor using the Binova Financial Decision Canvas (FDC) framework. I do not have a complete Balance Sheet yet, so use Quick Estimation Mode (5 Core Numbers).
 
-Ini data bisnis dan keputusan yang ingin saya uji:
-1. Keputusan bisnis: [contoh: Beli mesin baru / Buka cabang ke-2 / Terima PO termin 60 hari]
-2. Total dana riil dibutuhkan (termasuk biaya tersembunyi & modal kerja awal): Rp [isi angka]
-3. Saldo kas aman bisnis saat ini: Rp [isi angka]
-4. Rata-rata omzet per bulan: Rp [isi angka] | Perkiraan Margin Kotor (GPM): [isi %]
-5. Biaya tetap rutin per bulan (gaji, sewa, listrik, cicilan): Rp [isi angka]
-6. Jenis keputusan: [Pintu 1 Arah (sulit dibatalkan) / Pintu 2 Arah (bisa disewa/pilot kecil)]
+Here is my business data and the decision I want to test:
+1. Business decision: [e.g., Buy a new machine / Open a 2nd branch / Accept a 60-day payment-term PO]
+2. Total real capital required (including hidden costs & initial working capital): [amount]
+3. Current unrestricted safe cash balance: [amount]
+4. Average monthly revenue: [amount] | Estimated Gross Profit Margin (GPM): [%]
+5. Mandatory monthly fixed costs (payroll, rent, utilities, routine installments): [amount]
+6. Decision door type: [One-Way Door (hard to reverse) / Two-Way Door (can lease or run a small pilot)]
 
-Tugasmu:
-1. Hitung Titik Impas (BEP/bulan), Margin of Safety (%), dan sisa napas kas (dalam bulan) setelah dana keputusan keluar.
-2. Beri penilaian tajam (AMAN / WASPADA / KRITIS) untuk napas kas, BEP, dan risiko pintu keluar.
-3. Berikan 1 vonis tegas: SETUJU JALAN, UJI COBA KECIL, UBAH STRUKTUR, atau TUNDA / TOLAK.
-4. Jika belum layak jalan penuh, usulkan 2 cara mengubah keputusan ini menjadi Pintu 2 Arah yang lebih hemat kas, lengkap dengan 1 batas cut-loss terukur.
+Your tasks:
+1. Calculate Monthly Break-Even Point (BEP), Margin of Safety (%), and post-decision cash runway (in months).
+2. Assign a sharp status (SAFE / CAUTION / CRITICAL) for cash runway, break-even safety, and exit-door risk.
+3. Lock 1 decisive verdict: APPROVE & PROCEED, SMALL PILOT, RESTRUCTURE, or HOLD / REJECT.
+4. If it is not ready for full execution, propose 2 ways to convert this into a cash-light Two-Way Door pilot with 1 measurable cut-loss trigger.
 ```
 
-## Prompt 2: Audit Penuh 5 Gerbang FDC (Keputusan Strategis / CapEx / Utang)
-*Cocok untuk perusahaan menengah-besar dengan data Laba Rugi, Arus Kas, dan Neraca.*
+## Prompt 2: Full 5-Gate Financial Decision Canvas Audit (CapEx / Expansion / Debt)
+*Best for mid-sized and large companies with Income Statement, Cash Flow, and Balance Sheet data.*
 
 ```text
-Bertindaklah sebagai CFO senior menggunakan kerangka 5 Gerbang Binova Financial Decision Canvas (FDC). Jangan bersikap terlalu ramah; uji keputusan saya secara ketat dan objektif.
+Act as a senior CFO applying the 5-Gate Binova Financial Decision Canvas (FDC). Do not be overly polite; stress-test my decision strictly and objectively.
 
-ZONA 0 - KEPUTUSAN:
-- Rencana: [isi keputusan]
-- CapEx / Nilai Awal: Rp [angka] | Biaya Tersembunyi & Modal Kerja: Rp [angka]
-- Sumber Pendanaan: [Kas Internal / Utang Bank / Leasing / Investor]
-- Jenis Pintu: [Pintu 1 Arah / Pintu 2 Arah]
+ZONE 0 - DECISION:
+- Plan: [describe decision]
+- Headline CapEx / Initial Outlay: [amount] | Hidden Costs & Working Capital: [amount]
+- Funding Source: [Internal Cash / Bank Loan / Leasing / Investor]
+- Door Type: [One-Way Door / Two-Way Door]
 
-DATA KEUANGAN TERAKHIR (Periode: [isi periode]):
-- Omzet: Rp [angka] (Periode lalu: Rp [angka])
-- HPP: Rp [angka] | OPEX (Biaya Tetap/Usaha): Rp [angka]
-- Laba Usaha (EBIT): Rp [angka] | Beban Bunga: Rp [angka] | Laba Bersih: Rp [angka]
-- Arus Kas Operasi (OCF): Rp [angka]
-- Kas & Setara Kas: Rp [angka] | Piutang: Rp [angka] | Persediaan: Rp [angka] | Utang Usaha: Rp [angka]
-- Utang Lancar: Rp [angka] | Total Utang Berbunga: Rp [angka] | Total Ekuitas: Rp [angka]
-- Biaya Modal / Bunga Acuan (WACC): [misal 12%]
+LATEST FINANCIAL DATA (Period: [specify period]):
+- Revenue: [amount] (Prior period: [amount])
+- COGS: [amount] | OPEX (Fixed / Operating Expenses): [amount]
+- Operating Profit (EBIT): [amount] | Interest Expense: [amount] | Net Income: [amount]
+- Operating Cash Flow (OCF): [amount]
+- Cash & Equivalents: [amount] | Accounts Receivable: [amount] | Inventory: [amount] | Accounts Payable: [amount]
+- Current Liabilities: [amount] | Total Interest-Bearing Debt: [amount] | Total Equity: [amount]
+- Benchmark Cost of Capital (WACC): [e.g., 12%]
 
-Tugasmu:
-1. Hitung metrik wajib di tiap gerbang: G1 (DSO, DIO, DPO, CCC, Quick Ratio), G2 (GPM, BEP, Margin of Safety), G3 (NPM, Quality of Income = OCF/Laba, Disiplin OPEX), G4 (ROE & Spread terhadap WACC), G5 (DER Berbunga & Interest Coverage Ratio).
-2. Tampilkan Tabel Skor 5 Gerbang (AMAN / WASPADA / KRITIS).
-3. Kunci 1 Vonis Final (SETUJU JALAN / UJI COBA KECIL / UBAH STRUKTUR / TUNDA / TOLAK) dan jelaskan gerbang mana yang jadi penentu utama.
-4. Susun 3 syarat wajib sebelum eksekusi dalam 30 hari ke depan.
+Your tasks:
+1. Calculate mandatory metrics per gate: G1 (DSO, DIO, DPO, CCC, Quick Ratio), G2 (GPM, BEP, Margin of Safety), G3 (NPM, Quality of Income = OCF/Net Income, OPEX discipline), G4 (ROE & Value Spread vs WACC), G5 (Interest-Bearing DER & Interest Coverage Ratio).
+2. Display a 5-Gate Scorecard Table (SAFE / CAUTION / CRITICAL).
+3. Lock 1 Final Verdict (APPROVE & PROCEED / SMALL PILOT / RESTRUCTURE / HOLD / REJECT) and explain which gate drove the decision.
+4. List 3 mandatory conditions to complete over the next 30 days before committing full capital.
 ```
 
-## Prompt 3: Rontgen Tutup Buku Bonus FRC (Common-Size, Profit-to-Cash & DuPont)
-*Cocok dipakai saat evaluasi kuartalan atau tutup buku akhir tahun sebelum menyusun anggaran tahun depan.*
+## Prompt 3: Bonus Financial Review Canvas Diagnostic (Common-Size, Profit-to-Cash & DuPont)
+*Best for quarterly reviews or year-end closing before setting next year's budget.*
 
 ```text
-Lakukan rontgen keuangan tutup buku menggunakan kerangka Binova Financial Review Canvas (FRC) untuk data bisnis saya berikut:
+Run a period-end financial diagnostic using the Binova Financial Review Canvas (FRC) on my business data below:
 
-- Periode Pembanding (Tahun Lalu): Omzet Rp [X], HPP Rp [X], OPEX Rp [X], Laba Bersih Rp [X], OCF Rp [X], Total Aset Rp [X], Ekuitas Rp [X].
-- Periode Berjalan (Tahun Ini): Omzet Rp [Y], HPP Rp [Y], OPEX Rp [Y], Laba Bersih Rp [Y], OCF Rp [Y], Piutang Rp [Y], Kas Rp [Y], Utang Berbunga Rp [Y], Total Aset Rp [Y], Ekuitas Rp [Y].
+- Prior Period (Last Year): Revenue [X], COGS [X], OPEX [X], Net Income [X], OCF [X], Total Assets [X], Equity [X].
+- Current Period (This Year): Revenue [Y], COGS [Y], OPEX [Y], Net Income [Y], OCF [Y], Receivables [Y], Cash [Y], Interest-Bearing Debt [Y], Total Assets [Y], Equity [Y].
 
-Tolong sajikan analisis dalam 4 bagian ringkas:
-1. Common-Size & Deteksi Kebocoran: Hitung perubahan porsi HPP% dan OPEX% terhadap omzet dalam rupiah maupun persentase. Di pos mana uang paling banyak bocor?
-2. Jembatan Laba ke Kas: Hitung Quality of Income (OCF / Laba Bersih). Jika OCF jauh lebih kecil dari laba, lacak apakah tertahan di piutang/stok. Jika OCF positif padahal bisnis rugi (seperti kasus jebakan kas semu NAYZ), beri peringatan keras.
-3. Bedah DuPont 3-Faktor (ROE = NPM x Asset Turnover x Leverage): Faktor mana yang menarik turun ROE saya?
-4. Kotak Handoff ke FDC: Ringkas 4 angka baseline (Kas Aman, GPM%, DSO, dan Ruang Utang) untuk menguji rencana ekspansi tahun depan.
+Present your analysis in 4 concise sections:
+1. Common-Size & Leakage Detection: Calculate shifts in COGS% and OPEX% of revenue in both currency and percentage terms. Where is the largest margin leak?
+2. Profit-to-Cash Bridge: Compute Quality of Income (OCF / Net Income). If OCF trails Net Income, trace whether cash is stuck in receivables or inventory. If OCF is positive while the business is losing money (like the NAYZ Fake Cash Trap), issue a hard warning.
+3. 3-Factor DuPont Breakdown (ROE = NPM x Asset Turnover x Leverage): Which lever is pulling ROE down?
+4. Handoff Box to Financial Decision Canvas: Summarize 4 baseline numbers (Safe Cash, GPM%, DSO, and Debt Headroom) to test next year's expansion plans.
 ```
 
-## Prompt 4: Detektor Jebakan Kas Semu (Ala Kasus NAYZ)
-*Pakai prompt ini saat saldo rekening terasa cukup banyak, tetapi penjualan sedang melambat atau margin menipis.*
+## Prompt 4: Fake Cash Trap Detector (Inspired by the NAYZ Case)
+*Use when your bank balance looks comfortable, yet sales are slowing or margins are thinning.*
 
 ```text
-Saya merasa saldo kas bisnis saya cukup aman untuk mulai ekspansi/belanja aset baru, tapi saya takut terkena "Jebakan Kas Semu" (seperti kasus publik NAYZ di mana OCF positif Rp12,2M dari penarikan piutang, padahal omzet turun -31,9% dan rugi bersih -Rp4,29M).
+My business cash balance looks thick enough to fund expansion or new assets, but I am concerned about falling into a "Fake Cash Trap" (similar to the audited NAYZ case where OCF was +IDR 12.2B from one-off receivables collection even though revenue dropped -31.9% and net income was -IDR 4.29B).
 
-Ini kondisi saya 6 bulan terakhir:
-- Tren omzet 6 bulan terakhir: [naik / datar / turun ...%]
-- Perkiraan laba/rugi bersih berjalan: Rp [angka]
-- Saldo kas masuk operasional: Rp [angka]
-- Asal kas masuk terbesar bulan ini: [penjualan rutin / penagihan piutang lama / jual stok lama / DP proyek / pinjaman]
-- Rencana pengeluaran besar: Rp [angka] untuk [tujuan]
+Here is my situation over the past 6 months:
+- 6-month revenue trend: [growing / flat / down ...%]
+- Estimated trailing net profit or loss: [amount]
+- Operating cash inflows: [amount]
+- Largest source of cash inflow this month: [recurring sales / collecting old receivables / clearing old stock / project deposits / loan]
+- Planned major expenditure: [amount] for [purpose]
 
-Audit secara jujur: apakah kas saya benar-benar "kas hasil mesin laba" atau "kas sekali jalan"? Jika semu, berapa batas aman maksimal yang boleh saya belanjakan bulan ini?
+Give me an honest audit: is my cash balance coming from a healthy profit engine or one-off cash liquidation? If it is a Fake Cash Trap, what is the maximum safe capital I should spend this month?
 ```
 
-## Prompt 5: Simulator Stress-Test & Rekayasa "Ubah Struktur" (Pintu 1 Arah -> Pintu 2 Arah)
-*Pakai prompt ini ketika hasil FDC awalnya WASPADA atau KRITIS, lalu kamu ingin mencari jalan tengah yang aman.*
+## Prompt 5: Stress-Test Simulator & "Restructure" Engineering (One-Way -> Two-Way Door)
+*Use when your initial Financial Decision Canvas result is CAUTION or CRITICAL and you want a safer structure.*
 
 ```text
-Keputusan bisnis saya ([isi rencana & nilai Rp]) baru saja mendapat status [UBAH STRUKTUR / TUNDA] di Binova FDC karena masalah di [sebutkan gerbang yg merah/kuning, misal DSO panjang / kas tipis / BEP terlalu tinggi].
+My planned business decision ([describe plan & capital amount]) just received a [RESTRUCTURE / HOLD] status on the Binova Financial Decision Canvas due to issues in [list red/yellow gates, e.g., high DSO / thin cash runway / high BEP].
 
-Lakukan simulasi 3 skenario stress-test (Pesimis: omzet -25%, Moderat: sesuai target, Optimis: +15%) dan bantu saya merekayasa ulang strukturnya:
-1. Bagaimana cara memecah belanja Pintu 1 Arah ini menjadi eksperimen Pintu 2 Arah berbiaya maksimal 20% dari rencana awal?
-2. Berapa syarat DP dari pelanggan atau perpanjangan termin supplier (DPO) yang dibutuhkan agar arus kas 120 hari tidak pernah minus?
-3. Tentukan 3 KPI gerbang (Go/No-Go metrics) dalam 60 hari pertama: jika tercapai lanjut, jika gagal langsung stop (cut-loss).
+Run a 3-scenario stress-test (Bear: revenue -25%, Base: on target, Bull: +15%) and help me re-engineer the structure:
+1. How can we break this One-Way Door commitment into a Two-Way Door pilot costing at most 20% of the original outlay?
+2. What customer deposit terms or supplier payment-term extension (DPO) are needed so 120-day cash flow never turns negative?
+3. Define 3 Go/No-Go KPI gates for the first 60 days: if hit, scale up; if missed, trigger an immediate cut-loss.
 ```
 
-## Prompt 6: Sparring Partner Rapat Direksi / Presentasi Bank & Investor
-*Pakai prompt ini sebelum rapat penting agar kamu siap menghadapi pertanyaan paling pedas.*
+## Prompt 6: Boardroom / Bank / Investor Pitch Sparring Partner
+*Use before a high-stakes presentation to prepare for the toughest questions.*
 
 ```text
-Saya akan mempresentasikan keputusan [isi keputusan, nilai Rp] kepada [Partner Bisnis / Direksi / Bank / Investor] menggunakan data FDC berikut: [tempel hasil FDC kamu].
+I am about to present a decision ([describe decision & capital amount]) to [Business Partners / Board of Directors / Bank / Investors] using these Financial Decision Canvas results: [paste your FDC summary].
 
-Berperanlah sebagai anggota komite investasi/kredit yang sangat skeptis.
-1. Berikan 5 pertanyaan paling tajam dan menohok yang kemungkinan besar akan mereka tanyakan tentang arus kas, BEP, atau risiko gagal bayar.
-2. Setelah saya menjawab (atau langsung sekarang), bantu susun jawaban berbasis angka yang tenang, jujur, dan meyakinkan, lengkap dengan rencana mitigasi cut-loss.
+Act as a highly skeptical investment/credit committee member:
+1. Ask the 5 sharpest, toughest questions they are most likely to raise regarding cash runway, break-even safety, or repayment risk.
+2. Help me craft calm, honest, numbers-backed answers for each question, paired with a concrete cut-loss mitigation plan.
 ```
 
-## Prompt 7: Ekstrak Laporan Keuangan (Upload PDF / Excel / Foto -> Tabel FDC)
-*Pakai prompt ini saat kamu mengunggah file Laba Rugi, Neraca, atau Arus Kas langsung ke chat AI.*
+## Prompt 7: Financial Statement Extractor (Upload PDF / Excel / Photo -> FDC Table)
+*Use when uploading an Income Statement, Balance Sheet, or Cash Flow Statement directly into an AI chat.*
 
 ```text
-Saya mengunggah laporan keuangan bisnis saya (sudah disamarkan identitas sensitifnya). Tolong ekstrak angka-angka berikut ke dalam tabel rapi yang siap disalin ke Binova Financial Decision Canvas (FDC) dan Bonus FRC:
-1. Penjualan Bersih (Periode Lalu & Periode Ini)
-2. HPP / Beban Pokok Penjualan & Laba Kotor (serta GPM%)
-3. Beban Usaha / OPEX & Laba Usaha (EBIT)
-4. Beban Bunga & Laba/Rugi Bersih (serta NPM%)
-5. Arus Kas Operasi (OCF) & Belanja Modal (CapEx)
-6. Kas & Setara Kas, Piutang Usaha, Persediaan, Utang Usaha, Utang Lancar, Utang Berbunga, Total Aset, dan Total Ekuitas.
+I am uploading my anonymized business financial statements. Please extract the following figures into a clean table ready to copy into the Binova Financial Decision Canvas and Bonus Financial Review Canvas:
+1. Net Revenue (Prior Period & Current Period)
+2. COGS & Gross Profit (plus GPM%)
+3. Operating Expenses (OPEX) & Operating Profit (EBIT)
+4. Interest Expense & Net Income / Loss (plus NPM%)
+5. Operating Cash Flow (OCF) & Capital Expenditure (CapEx)
+6. Cash & Equivalents, Accounts Receivable, Inventory, Accounts Payable, Current Liabilities, Interest-Bearing Debt, Total Assets, and Total Equity.
 
-Jika ada pos yang tidak tersedia di dokumen, tulis "TIDAK TERSEDIA" (jangan menebak). Setelah ekstraksi selesai, tanyakan keputusan bisnis apa yang ingin saya uji memakai data ini.
+If any line item is absent from the document, write "NOT AVAILABLE" (never guess). Once extraction is complete, ask me which business decision I want to test with these numbers.
 ```
