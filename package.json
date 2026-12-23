@@ -1,18 +1,21 @@
 {
   "name": "@binovainstitute/financial-decision-canvas",
-  "version": "1.1.0",
-  "description": "Open-access Financial Decision Canvas (5 Gates) & Financial Review Canvas framework, zero-dependency calculation engine, and AI Copilot pack by Binova Institute",
+  "version": "1.2.0",
+  "description": "Open-access Financial Decision Canvas (5 Gates) & Financial Review Canvas framework, zero-dependency calculation engine, and open-source Financial Decision Expert AI Agent Skill by Binova Institute",
   "type": "module",
   "main": "core/engine.mjs",
   "exports": {
     ".": "./core/engine.mjs"
   },
   "scripts": {
-    "test": "node core/engine.test.mjs"
+    "test": "node core/engine.test.mjs",
+    "test:parity": "python3 skills/financial-decision-expert/scripts/verify_parity.py"
   },
   "keywords": [
     "financial-decision-canvas",
     "financial-review-canvas",
+    "financial-decision-expert",
+    "agent-skills",
     "binova-institute",
     "cashflow",
     "decision-making",
