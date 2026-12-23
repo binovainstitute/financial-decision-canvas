@@ -1,0 +1,84 @@
+{
+  "version": "1.2.0",
+  "description": "Canonical shared test suite verifying 100% parity between core/engine.mjs and skills/financial-decision-expert/scripts/fdc_calc.py",
+  "cases": [
+    {
+      "id": "case_1_nayz_fake_cash_trap",
+      "description": "Fake Cash Trap signal (NAYZ pattern): receivables-driven cash while operating at a loss",
+      "input": {
+        "cashBalance": 1200000000,
+        "monthlyFixedCost": 220000000,
+        "monthlyRevenue": 300000000,
+        "grossMarginPct": 40,
+        "investmentCost": 500000000,
+        "isOneWayDoor": true,
+        "cashFromReceivablesOnly": true
+      },
+      "expectedVerdict": "HOLD / REJECT",
+      "expectedGate3Pass": false
+    },
+    {
+      "id": "case_2_mika_healthy_proceed",
+      "description": "Healthy business: >3 months post-decision runway, strong MoS, fast payback",
+      "input": {
+        "cashBalance": 1000000000,
+        "monthlyFixedCost": 150000000,
+        "monthlyRevenue": 500000000,
+        "grossMarginPct": 45,
+        "investmentCost": 250000000,
+        "isOneWayDoor": true,
+        "expectedMonthlyNetLift": 25000000,
+        "cashFromReceivablesOnly": false
+      },
+      "expectedVerdict": "PROCEED",
+      "expectedPassedCount": 5
+    },
+    {
+      "id": "case_3_ppgl_small_pilot",
+      "description": "Solid cash runway and operating profit, but slow 30-month payback -> Two-Way Door pilot",
+      "input": {
+        "cashBalance": 1000000000,
+        "monthlyFixedCost": 150000000,
+        "monthlyRevenue": 500000000,
+        "grossMarginPct": 45,
+        "investmentCost": 300000000,
+        "isOneWayDoor": false,
+        "expectedMonthlyNetLift": 10000000,
+        "cashFromReceivablesOnly": false
+      },
+      "expectedVerdict": "SMALL PILOT (TWO-WAY DOOR)",
+      "expectedPassedCount": 4
+    },
+    {
+      "id": "case_4_boundary_runway_fail",
+      "description": "Boundary test: runway drops to 2.93 months (<3.0) despite healthy operating margins",
+      "input": {
+        "cashBalance": 740000000,
+        "monthlyFixedCost": 150000000,
+        "monthlyRevenue": 550000000,
+        "grossMarginPct": 50,
+        "investmentCost": 300000000,
+        "isOneWayDoor": false,
+        "expectedMonthlyNetLift": 40000000,
+        "cashFromReceivablesOnly": false
+      },
+      "expectedVerdict": "HOLD / REJECT",
+      "expectedGate1Pass": false
+    },
+    {
+      "id": "case_5_no_lift_high_capital_intensity",
+      "description": "No expectedMonthlyNetLift provided; capital outlay is 40% of cash (>35% threshold)",
+      "input": {
+        "cashBalance": 2000000000,
+        "monthlyFixedCost": 200000000,
+        "monthlyRevenue": 700000000,
+        "grossMarginPct": 42,
+        "investmentCost": 800000000,
+        "isOneWayDoor": true,
+        "cashFromReceivablesOnly": false
+      },
+      "expectedVerdict": "SMALL PILOT (TWO-WAY DOOR)",
+      "expectedPassedCount": 4
+    }
+  ]
+}
