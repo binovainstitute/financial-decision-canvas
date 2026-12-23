@@ -1,0 +1,16 @@
+{
+  "name": "binovainstitute-financial-decision-expert",
+  "version": "1.2.0",
+  "owner": {
+    "name": "Binova Institute",
+    "url": "https://binovainstitute.com"
+  },
+  "plugins": [
+    {
+      "name": "financial-decision-expert",
+      "description": "Open-source CFO 5-Gate financial decision stress-test engine and skill by Binova Institute.",
+      "source": "./skills/financial-decision-expert",
+      "license": "Apache-2.0 AND CC-BY-SA-4.0"
+    }
+  ]
+}
