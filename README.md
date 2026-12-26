@@ -1,7 +1,7 @@
 # Financial Decision Canvas & Financial Review Canvas
 
-[![Content License: CC BY-SA 4.0](https://img.shields.io/badge/Content_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-CONTENT-CC-BY-SA-4.0.txt)
-[![Code License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE-CODE-APACHE-2.0.txt)
+[![Content License: CC BY-SA 4.0](https://img.shields.io/badge/Content_License-CC_BY--SA_4.0-lightgrey.svg)](LICENSE-CONTENT)
+[![Code License: Apache 2.0](https://img.shields.io/badge/Code_License-Apache_2.0-blue.svg)](LICENSE)
 [![Agent Skills Standard](https://img.shields.io/badge/Agent_Skill-agentskills.io-0f766e.svg)](skills/financial-decision-expert/)
 [![Binova Institute](https://img.shields.io/badge/By-Binova_Institute-191839.svg)](https://binovainstitute.com/financial-decision-canvas/)
 
@@ -71,12 +71,20 @@ const result = evaluateFinancialDecision({
 console.log(result.verdict, result.metrics);
 ```
 
+
+## Binova Open-Source Decision Ecosystem
+
+Use Financial Decision Canvas together with the other zero-dependency frameworks from Binova Institute:
+- **Step 1 (Pre-Launch Idea & Pricing Validation):** [Business Simulator (v1.0.0)](https://github.com/binovainstitute/business-simulator) ([Web Page](https://binovainstitute.com/business-simulator/)) - test product ideas, WTP, and 10,000-trial correlated unit economics before spending CapEx.
+- **Step 2 (Historical Financial Audit):** [Financial Review Canvas (v1.0.0)](https://github.com/binovainstitute/financial-review-canvas) ([Web Page](https://binovainstitute.com/financial-review-canvas/)) - audit trailing 3 to 24 month financial statements and extract 4 verified baseline numbers for Gates 1 to 4.
+- **Step 3 (Capital Allocation Stress-Test):** **Financial Decision Canvas (v1.2.0)** (this repository).
+
 ## Licensing, Required Attribution & Corporate Privacy
 
 This repository is free for personal, academic, and commercial use under a dual-scope open license:
-- **Canvas, PDFs, Skill Docs, Prompts & Datasets:** [CC BY-SA 4.0](LICENSE-CONTENT-CC-BY-SA-4.0.txt) (attribution to **Binova Institute** is required, and publicly redistributed derivatives must use CC BY-SA 4.0).
+- **Canvas, PDFs, Skill Docs, Prompts & Datasets:** [CC BY-SA 4.0](LICENSE-CONTENT) (attribution to **Binova Institute** is required, and publicly redistributed derivatives must use CC BY-SA 4.0).
 - **100% Private Internal Corporate Use:** Filling out or adapting the canvas for internal company decisions never obligates you to publish confidential financial figures or internal documents.
-- **Application Code, Python Scripts & Calculation Engine:** [Apache 2.0](LICENSE-CODE-APACHE-2.0.txt) (must preserve the [NOTICE](NOTICE) file).
+- **Application Code, Python Scripts & Calculation Engine:** [Apache 2.0](LICENSE) (must preserve the [NOTICE](NOTICE) file).
 
 See ready-to-copy attribution formats in [ATTRIBUTION.md](ATTRIBUTION.md) and educational scope boundaries in [DISCLAIMER.md](DISCLAIMER.md).
 
