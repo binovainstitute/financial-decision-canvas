@@ -71,13 +71,18 @@ const result = evaluateFinancialDecision({
 console.log(result.verdict, result.metrics);
 ```
 
+## Binova Open-Source Decision & Finance Ecosystem
 
-## Binova Open-Source Decision Ecosystem
+Use **Financial Decision Canvas** alongside all 6 zero-dependency open-source tools from **Binova Institute**:
 
-Use Financial Decision Canvas together with the other zero-dependency frameworks from Binova Institute:
-- **Step 1 (Pre-Launch Idea & Pricing Validation):** [Business Simulator (v1.0.0)](https://github.com/binovainstitute/business-simulator) ([Web Page](https://binovainstitute.com/business-simulator/)) - test product ideas, WTP, and 10,000-trial correlated unit economics before spending CapEx.
-- **Step 2 (Historical Financial Audit):** [Financial Review Canvas (v1.0.0)](https://github.com/binovainstitute/financial-review-canvas) ([Web Page](https://binovainstitute.com/financial-review-canvas/)) - audit trailing 3 to 24 month financial statements and extract 4 verified baseline numbers for Gates 1 to 4.
-- **Step 3 (Capital Allocation Stress-Test):** **Financial Decision Canvas (v1.2.0)** (this repository).
+| Tool | Pillar | Purpose | Links |
+| :--- | :--- | :--- | :--- |
+| **[binova-cash-parser](https://github.com/binovainstitute/binova-cash-parser)** | Finance | Bank statement parsing and cash flow categorization | [GitHub](https://github.com/binovainstitute/binova-cash-parser) |
+| **[binova-finance-calculator](https://github.com/binovainstitute/binova-finance-calculator)** | Finance | Quick BEP, cash runway, margin, and sensitivity calculator | [Web](https://binovainstitute.com/finance-calculator/) / [GitHub](https://github.com/binovainstitute/binova-finance-calculator) |
+| **[Financial Review Canvas](https://github.com/binovainstitute/financial-review-canvas)** | Finance | 5-Pillar trailing financial statement diagnostic (v1.0.0) | [Web](https://binovainstitute.com/financial-review-canvas/) / [GitHub](https://github.com/binovainstitute/financial-review-canvas) |
+| **Financial Decision Canvas (this repo)** | Finance | 5-Gate forward capital allocation stress-test (v1.2.0) | [Web](https://binovainstitute.com/financial-decision-canvas/) / [GitHub](https://github.com/binovainstitute/financial-decision-canvas) |
+| **[Business Simulator](https://github.com/binovainstitute/business-simulator)** | Bisnis | 6-stage market, pricing WTP, and Monte Carlo unit economics (v1.0.0) | [Web](https://binovainstitute.com/business-simulator/) / [GitHub](https://github.com/binovainstitute/business-simulator) |
+| **[binova-geo-radar](https://github.com/binovainstitute/binova-geo-radar)** | Inovasi | Live technical GEO/AEO scanner and 3-AI visibility audit (v1.0.0) | [Web](https://binovainstitute.com/geo-radar/) / [GitHub](https://github.com/binovainstitute/binova-geo-radar) |
 
 ## Licensing, Required Attribution & Corporate Privacy
 
@@ -92,6 +97,9 @@ See ready-to-copy attribution formats in [ATTRIBUTION.md](ATTRIBUTION.md) and ed
 
 The framework and toolkit are always free. If your leadership team wants a confidential boardroom clinic (*Applied Decision Clinic*), a 1-day *Pilot Decision Session*, or a 6-week *Action Learning Sprint* under Full Mutual NDA and 100% Client IP Ownership, explore our corporate track:
 - Official page: [binovainstitute.com/financial-decision-canvas](https://binovainstitute.com/financial-decision-canvas/)
+- Informal MBA & 26 Practical Playbooks: [binovainstitute.com/blog](https://binovainstitute.com/blog/)
 - Boardroom Approval Pack: [binovainstitute.com/boardroom-pack](https://binovainstitute.com/boardroom-pack/)
 - Corporate inquiry form: [tally.so/r/0V8M0Q](https://tally.so/r/0V8M0Q)
+- LinkedIn: [linkedin.com/company/binovainstitute](https://www.linkedin.com/company/binovainstitute/)
+- Threads Ecosystem: [@binovainstitute](https://www.threads.com/@binovainstitute) | [@bisnisframework](https://www.threads.com/@bisnisframework) | [@inovasiframework](https://www.threads.com/@inovasiframework)
 - Email: `info@binovainstitute.com`
